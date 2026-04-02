@@ -1,6 +1,6 @@
 {
 "$schema": "https://getcomposer.org/schema.json",
-"name": "ncc/laravel-wp-local-packages",
+"name": "ncc/packages",
   "description": "Một package laravel + wp của Nguyễn Chí Công",
   "autoload": {
     "psr-4": {
