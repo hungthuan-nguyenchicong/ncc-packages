@@ -1,5 +1,5 @@
 {
-"$schema": "https://getcomposer.org/schema.json",
+"$schema": "./json-schema.json",
 "name": "ncc/packages",
   "description": "Một package laravel + wp của Nguyễn Chí Công",
   "autoload": {
