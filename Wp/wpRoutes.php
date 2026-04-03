@@ -2,6 +2,8 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/a', function() {
-    return 'a';
+Route::get('/', function() {
+    return view('wp-view::index');
 });
+Route::get('/category/{slug}', [\Ncc\Wp\Categories\CategoryController::class , 'show'])->name('wp-category');
+// /category/uncategorized
